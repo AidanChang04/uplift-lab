@@ -1,0 +1,79 @@
+{
+  "checkpoint": "Checkpoint 10 \u2014 Propensity-Adjusted Causal Model Selection (R-Loss)",
+  "primary_selection_criterion": "Min Mean 5-Fold Validation R-Loss (Pre-Specified)",
+  "secondary_cv_diagnostics": [
+    "IPW_Qini_Hajek",
+    "IPW_Qini_HT",
+    "DR_Qini",
+    "DR_Policy_Pos",
+    "Unweighted_Qini_CP9Ref"
+  ],
+  "rloss_weighting_caveat": "R-Loss targets overlap-weighted squared ITE error E[e*(1-e*)(tau* - tau_hat)^2] and places less weight on weak-overlap regions.",
+  "selected_rounds_cp10_rloss": {
+    "S-Learner": 300,
+    "T-Learner": 75,
+    "X-Learner": 75,
+    "DR-Learner": 25,
+    "Propensity-OR-LogitBoost": 50
+  },
+  "selected_rounds_cp9_unweighted_qini": {
+    "S-Learner": 25,
+    "T-Learner": 25,
+    "X-Learner": 200,
+    "DR-Learner": 50,
+    "Propensity-OR-LogitBoost": 25
+  },
+  "frozen_manifest": {
+    "freeze_status": "FROZEN_BEFORE_TEST_EVALUATION",
+    "primary_selection_criterion": "Min Mean 5-Fold Validation R-Loss (Pre-Specified)",
+    "selected_rounds": {
+      "S-Learner": 300,
+      "T-Learner": 75,
+      "X-Learner": 75,
+      "DR-Learner": 25,
+      "Propensity-OR-LogitBoost": 50
+    },
+    "train_ids_sha256": "e3b151cd459c3e925b4e2bbf199af3b091665bfd651694facc6c3e6c8442103e",
+    "config_sha256": "134c7f1106f12fd552fbba3ecfffaf6b02d0c7155bb6d9db37bc8bbb6e841290",
+    "model_file_sha256": {
+      "cp10_s_learner.joblib": "b2732dc512d77f4e151e6316fab3a6f2797389447a5ee8cb2632f8aa4e7d6291",
+      "cp10_t_learner.joblib": "3abaaf1eec2b93f59278926ffaee59a072c76c0f804df68cbe042aeb524ef93c",
+      "cp10_x_learner.joblib": "2f436ac98ab53305ed4624f956840a43e8e5ca348a6a4ba5d27fc74e587b063f",
+      "cp10_dr_learner.joblib": "3ce7067eab5e48bbf7d91f29e701d3249e09b93eac19069246ecca184f9bf35e",
+      "cp10_propensity_or_logit_boost.joblib": "c262a8491663390e0d92361da7ea22c1f4df387131180e6ac98f4c0f0981111e"
+    }
+  },
+  "testA_description": "Existing CP9 20,000-row test partition (previously evaluated in CP9; used strictly for controlled paired CP9 vs CP10 comparison)",
+  "testB_description": "Fresh untouched 20,000-row observational holdout from exact same DGP (FRESH_TEST_SEED=20261225, IDs 600000..619999)",
+  "bootstrap_resamples": 1000,
+  "bootstrap_seconds": 18.398021199995128,
+  "bootstrap_uncertainty_scope": "Test customer-sampling uncertainty conditional on fixed fitted models (does NOT capture full training/selection pipeline variability)",
+  "reload_max_abs_diff_testA": {
+    "S-Learner": 0.0,
+    "T-Learner": 0.0,
+    "X-Learner": 0.0,
+    "DR-Learner": 0.0,
+    "Propensity-OR-LogitBoost": 0.0
+  },
+  "reload_max_abs_diff_testB": {
+    "S-Learner": 0.0,
+    "T-Learner": 0.0,
+    "X-Learner": 0.0,
+    "DR-Learner": 0.0,
+    "Propensity-OR-LogitBoost": 0.0
+  },
+  "fit_seconds": {
+    "S-Learner": 0.38547229999676347,
+    "T-Learner": 0.18442830000276444,
+    "X-Learner": 0.3697656000003917,
+    "DR-Learner": 2.5933571999994456,
+    "Propensity-OR-LogitBoost": 4.409029800001008
+  },
+  "environment": {
+    "python": "3.11.9",
+    "lightgbm": "4.7.0",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1"
+  }
+}

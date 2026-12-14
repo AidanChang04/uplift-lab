@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telecom-uplift-modelling"
+version = "0.1.0"
+description = "Reproducible causal uplift modelling library and campaign targeting application for telecom marketing."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.4.6",
+    "pandas==3.1.1",
+    "scipy==1.17.1",
+    "scikit-learn==1.9.1",
+    "lightgbm==4.7.0",
+    "joblib==1.6.0",
+    "pyarrow==26.0.1",
+    "scikit-uplift==0.5.1",
+    "matplotlib==3.11.2",
+    "seaborn==0.13.2",
+    "plotly==7.2.0",
+    "streamlit==1.68.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "jupyter>=1.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

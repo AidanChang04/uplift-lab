@@ -1,0 +1,6 @@
+Model,R_Selected_By_RLoss_Primary,R_Selected_By_IPW_Qini_Hajek,R_Selected_By_DR_Qini,R_Selected_By_DR_Policy_Pos,R_Selected_By_Unweighted_Qini_CP9,R_Selected_By_NLL_ORLB_Only
+S-Learner,300,150,200,200,25,
+T-Learner,75,100,100,100,25,
+X-Learner,75,100,100,75,200,
+DR-Learner,25,25,50,150,150,
+Propensity-OR-LogitBoost,50,25,25,75,25,50.0

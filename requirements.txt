@@ -1,0 +1,19 @@
+# Core numerical & ML stack (pinned to match frozen Checkpoint 10 joblib artifacts)
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+joblib==1.6.0
+pyarrow==26.0.1
+scikit-uplift==0.5.1
+
+# Visualisation & interactive application
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.2.0
+streamlit==1.68.0
+
+# Notebooks & automated verification
+jupyter>=1.0.0
+pytest==9.2.0

@@ -1,0 +1,58 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Source and generated datasets
+data/raw/
+data/processed/
+data/predictions/
+
+# Model artifacts outside the runtime CP10 bundle
+/models/
+
+# Historical research results
+reports/results/*
+!reports/results/or_logit_boost/
+reports/results/or_logit_boost/*
+!reports/results/or_logit_boost/checkpoint10/
+
+# Keep the complete CP10 runtime bundle
+!reports/results/or_logit_boost/checkpoint10/

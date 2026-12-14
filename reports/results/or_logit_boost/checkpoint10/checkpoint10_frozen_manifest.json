@@ -1,0 +1,20 @@
+{
+  "freeze_status": "FROZEN_BEFORE_TEST_EVALUATION",
+  "primary_selection_criterion": "Min Mean 5-Fold Validation R-Loss (Pre-Specified)",
+  "selected_rounds": {
+    "S-Learner": 300,
+    "T-Learner": 75,
+    "X-Learner": 75,
+    "DR-Learner": 25,
+    "Propensity-OR-LogitBoost": 50
+  },
+  "train_ids_sha256": "e3b151cd459c3e925b4e2bbf199af3b091665bfd651694facc6c3e6c8442103e",
+  "config_sha256": "134c7f1106f12fd552fbba3ecfffaf6b02d0c7155bb6d9db37bc8bbb6e841290",
+  "model_file_sha256": {
+    "cp10_s_learner.joblib": "b2732dc512d77f4e151e6316fab3a6f2797389447a5ee8cb2632f8aa4e7d6291",
+    "cp10_t_learner.joblib": "3abaaf1eec2b93f59278926ffaee59a072c76c0f804df68cbe042aeb524ef93c",
+    "cp10_x_learner.joblib": "2f436ac98ab53305ed4624f956840a43e8e5ca348a6a4ba5d27fc74e587b063f",
+    "cp10_dr_learner.joblib": "3ce7067eab5e48bbf7d91f29e701d3249e09b93eac19069246ecca184f9bf35e",
+    "cp10_propensity_or_logit_boost.joblib": "c262a8491663390e0d92361da7ea22c1f4df387131180e6ac98f4c0f0981111e"
+  }
+}
